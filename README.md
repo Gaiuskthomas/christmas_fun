@@ -3,21 +3,21 @@
 
 A festive Christmas tree animation built with Python, Pygame, and NumPy. Bring the Christmas spirit to your desktop with a beautiful animated Christmas-themed visual experience.
 
-## ✨ Features
+##  Features
 
-- 🎄 Animated Christmas tree visualization.
-- ✨ Festive visual effects and animations.
-- 🎨 Graphics powered by Pygame.
-- 🔢 Numerical operations powered by NumPy.
-- 🐍 Built entirely with Python.
+-  Animated Christmas tree visualization.
+-  Festive visual effects and animations.
+-  Graphics powered by Pygame.
+-  Numerical operations powered by NumPy.
+-  Built entirely with Python.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Python 3.9+**
 - **Pygame** – Graphics, rendering, and animations.
 - **NumPy** – Numerical computations.
 
-## 📋 Prerequisites
+##  Prerequisites
 
 Make sure you have Python 3.9 or above installed.
 
@@ -27,7 +27,7 @@ Check your Python version:
 python --version
 ```
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
 
@@ -59,7 +59,7 @@ pip install numpy pygame
 python christmas_tree.py
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 christmas_fun/
@@ -70,7 +70,7 @@ christmas_fun/
 └── .gitignore          # Git ignored files
 ```
 
-## 📦 Dependencies
+##  Dependencies
 
 The project requires:
 
@@ -79,7 +79,7 @@ numpy
 pygame
 ```
 
-## 🎅 Author
+##  Author
 
 **Gaius K Thomas**
 
